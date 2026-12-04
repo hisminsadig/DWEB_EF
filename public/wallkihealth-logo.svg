@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Logo WallkiHealth</title>
+  <defs>
+    <linearGradient id="a" x1="18" y1="18" x2="110" y2="110" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#62c7ff"/><stop offset="1" stop-color="#6577ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="#09192a"/>
+  <circle cx="64" cy="64" r="39" fill="none" stroke="url(#a)" stroke-width="6"/>
+  <ellipse cx="64" cy="64" rx="57" ry="20" fill="none" stroke="#77d9ff" stroke-width="4" transform="rotate(-24 64 64)"/>
+  <path d="M30 65h17l7-17 12 35 9-24 6 12h18" fill="none" stroke="#f5fbff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="111" cy="41" r="6" fill="#ffb45e"/>
+</svg>
